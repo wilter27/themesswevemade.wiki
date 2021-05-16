@@ -1,6 +1,6 @@
-Documenting my process?
+# Documenting my process?
 
-Components:
+## Components:
 VHS Tapes
 Glass
 Copper tape
@@ -10,11 +10,11 @@ ATTiny85
 
 ***
 
-Process:
-Step 1: Digitize VHS footage, disassemble tape cases.
+## Process:
+### Step 1: Digitize VHS footage, disassemble tape cases.
 Set tapes aside.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/H_arDqnQs48" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/H_arDqnQs48" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
 
 
 ***
@@ -24,7 +24,7 @@ Cut VHS cases into paper flowers.
 
 The VHS cases are made of cardboard.  After some trial and error with cut settings, I used my Silhouette Cameo to cut the cases into flowers.  I used [this file](https://svgcuts.com/index.php?main_page=product_info&cPath=45&products_id=82) from svgcuts.com as a template for the pattern.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/h2n8pAIKHE4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/h2n8pAIKHE4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`
 
 ![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621177041999-DOUCVFHW6DWWOWMSU9IV/ke17ZwdGBToddI8pDm48kKXVfAt9LsIMjK8AwFWz8mV7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0k5fwC0WRNFJBIXiBeNI5fI78j0ts3A8z_ZgW0PCOxDSlJi3w2G5bqTleurr0wG3pA/IMG_2209.JPG?format=750w)
 
