@@ -1,4 +1,4 @@
-(Documenting my process)[Divider#Documenting my process]
+[Interactive Room Divider](home#Interactive Room Divider)
 Components:
 Process:
 Step 1: Digitize VHS footage, disassemble tape cases.
