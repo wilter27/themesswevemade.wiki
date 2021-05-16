@@ -11,7 +11,8 @@
 ***
 
 ## Process:
-### Step 1: Digitize VHS footage, disassemble tape cases.
+### Step 1: 
+Digitize VHS footage, disassemble tape cases.
 Set tapes aside.
 
 [![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621178942251-UXYIJD6A8KLBAUXSPWQY/ke17ZwdGBToddI8pDm48kKJYfJORgGXfFPsdfAT4r7FZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZUJFbgE-7XRK3dMEBRBhUpxMF1NmYypl3b-p55nLNbMsfLmWBrwwL8inVA1zcb2APjJz0LQwqRNIvg5w0G8yMLQ/Screen+Shot+2021-05-16+at+8.28.32+AM.png?format=750w)](https://www.youtube.com/H_arDqnQs48)
@@ -46,7 +47,7 @@ I initially planned to use conductive paint, but lost my pen somewhere in the me
 
 ### Step 4:
 
-Program the ATTiny85
+Program the ATTiny85.
 
 I used an Arduino Uno as my ISP to program an ATTiny using the code provided by [High-Low Tech.](http://highlowtech.org/?p=1653)
 
