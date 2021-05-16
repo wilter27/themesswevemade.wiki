@@ -4,6 +4,7 @@
 [Digitize VHS footage, disassemble tape cases.](https://github.com/wilter27/themesswevemade/wiki#step-1)
 [...](https://github.com/wilter27/themesswevemade/wiki#step-2)
 [...](https://github.com/wilter27/themesswevemade/wiki#step-2)
+[...](https://github.com/wilter27/themesswevemade/wiki#step-2)
 Cut VHS cases into paper flowers.
 Step 3: Begin flower assembly.
 Step 4: Program the ATTiny85
