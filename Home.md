@@ -58,6 +58,7 @@ I used an Arduino Uno as my ISP to program an ATTiny using the code provided by 
 ### Step 5:
 
 Diagram the circuit.
+![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621185078153-1PBWUJ6G7GWSLVUVW7IK/ke17ZwdGBToddI8pDm48kLGzfeTj89fNjhxKf4CBKKB7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z5QPOohDIaIeljMHgDF5CVlOqpeNLcJ80NK65_fV7S1UcTZBUdlJAIoZHlcWjl2BZ5jMJDXPRLjJkiAgjkQri3ubSexTd1-frD7527z4SM9QQ/Interactive+Wallpaper+Sketch.png?format=750w)
 
 I drew it out and then made a draft of the circuit with copper tape to get a feel for the workflow and aesthetic elements the tape could provide for the project.
 
