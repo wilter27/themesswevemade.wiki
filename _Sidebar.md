@@ -1,15 +1,12 @@
-<p>[Interactive Room Divider](https://github.com/wilter27/themesswevemade/wiki#interactive-room-divider)  </p>
-<p>[Components](https://github.com/wilter27/themesswevemade/wiki#components)  </p>
-<p>[Process](https://github.com/wilter27/themesswevemade/wiki#process)  </p>
-<p>[Digitize VHS footage, disassemble tape cases.](https://github.com/wilter27/themesswevemade/wiki#step-1)  </p>
-<p>[...](https://github.com/wilter27/themesswevemade/wiki#step-2)  </p>
-<p>[...](https://github.com/wilter27/themesswevemade/wiki#step-2)  </p>
-<p>[...](https://github.com/wilter27/themesswevemade/wiki#step-2)  </p>
-Cut VHS cases into paper flowers.
-Step 3: Begin flower assembly.
-Step 4: Program the ATTiny85
-Step 5: Diagram the circuit.
-Step 6: Create base.
-Step 7: Create a general wiring foundation under and around the base.
-Step 8: Place LEDs and cap sensor VHS flowers.
-Step 9: Cleaning up loose ends.
+[Interactive Room Divider](https://github.com/wilter27/themesswevemade/wiki#interactive-room-divider)  
+[Components](https://github.com/wilter27/themesswevemade/wiki#components)  
+[Process](https://github.com/wilter27/themesswevemade/wiki#process)  
+[Digitize VHS footage, disassemble tape cases.](https://github.com/wilter27/themesswevemade/wiki#step-1)  
+[Cut VHS cases into paper flowers.](https://github.com/wilter27/themesswevemade/wiki#step-2)  
+[Begin flower assembly.](https://github.com/wilter27/themesswevemade/wiki#step-3)  
+[Program the ATTiny85.](https://github.com/wilter27/themesswevemade/wiki#step-4)  
+[Diagram the circuit.](https://github.com/wilter27/themesswevemade/wiki#step-5)  
+[Create base.](https://github.com/wilter27/themesswevemade/wiki#step-6)  
+[Create a general wiring foundation under and around the base.](https://github.com/wilter27/themesswevemade/wiki#step-7)  
+[Place LEDs and cap sensor VHS flowers.](https://github.com/wilter27/themesswevemade/wiki#step-8)  
+[Cleaning up loose ends.](https://github.com/wilter27/themesswevemade/wiki#step-9)  
