@@ -1,4 +1,4 @@
-[Interactive Room Divider](home#Interactive Room Divider)
+[Interactive Room Divider](https://github.com/wilter27/themesswevemade/wiki#interactive-room-divider)
 Components:
 Process:
 Step 1: Digitize VHS footage, disassemble tape cases.
