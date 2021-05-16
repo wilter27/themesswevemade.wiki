@@ -1,4 +1,4 @@
-# Documenting my process?
+# Interactive Room Divider
 
 ## Components:
 * VHS Tapes
