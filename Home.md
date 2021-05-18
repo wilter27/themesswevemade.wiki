@@ -67,7 +67,7 @@ Diagram the circuit.
 
 I drew it out and then made a draft of the circuit with copper tape to get a feel for the workflow and aesthetic elements the tape could provide for the project.
 
-This was particularly helpful in getting an understanding of how thin the strips of tape would need to be in order to avoid contacting multiple legs of the ATTiny and getting a handle on the best way to make them that size.  The ATTiny < str> will be glued in place in the next iteration,< /str> but I just placed it here with scotch tape to get a feel for the elements.
+This was particularly helpful in getting an understanding of how thin the strips of tape would need to be in order to avoid contacting multiple legs of the ATTiny and getting a handle on the best way to make them that size.  The ATTiny was I just placed here with scotch tape to get a feel for the elements.
 
 I used this to test the tiny/circuit process and prototype different wiring outcomes.
 
