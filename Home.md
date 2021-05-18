@@ -34,7 +34,11 @@ Begin flower assembly.
 
 ![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621177039248-9MEW0A0NQ2623B09PARG/ke17ZwdGBToddI8pDm48kKXVfAt9LsIMjK8AwFWz8mV7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0k5fwC0WRNFJBIXiBeNI5fI78j0ts3A8z_ZgW0PCOxDSlJi3w2G5bqTleurr0wG3pA/IMG_2213.JPG?format=750w)
 
-The petals needed to be curled to look more realistic.  I alternated the VHS cover designs and the blank back of the cover to give the flowers more depth.  I used copper tape to make one flower function as a capacitive touch sensor and attached LEDs to the rest of them, soldering as needed.
+The petals needed to be curled to look more realistic.  I alternated the VHS cover designs and the blank back of the cover to give the flowers more depth.  
+
+![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621319558412-UQOXLY9L2LRXWD0TSSHK/ke17ZwdGBToddI8pDm48kK60W-ob1oA2Fm-j4E_9NQB7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0kD6Ec8Uq9YczfrzwR7e2Mh5VMMOxnTbph8FXiclivDQnof69TlCeE0rAhj6HUpXkw/IMG_2371.JPG?format=750w)  
+  
+I used copper tape to make one flower function as a capacitive touch sensor and attached LEDs to the rest of them, soldering as needed.
 
 ![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621177047023-MEYHZH1VGTB7VXXAYCX5/ke17ZwdGBToddI8pDm48kKXVfAt9LsIMjK8AwFWz8mV7gQa3H78H3Y0txjaiv_0fDoOvxcdMmMKkDsyUqMSsMWxHk725yiiHCCLfrh8O1z4YTzHvnKhyp6Da-NYroOW3ZGjoBKy3azqku80C789l0k5fwC0WRNFJBIXiBeNI5fI78j0ts3A8z_ZgW0PCOxDSlJi3w2G5bqTleurr0wG3pA/IMG_2339.JPG?format=750w)
 
@@ -102,7 +106,7 @@ Not super technical, but intense.
 
 ***
 ### Step 8:
-Create a general wiring foundation under and around the base.
+Create a general wiring foundation.
 
 I used copper tape and wire to wire the circuit, but I hated it and redid it (temporarily?) using alligator clips and a breadboard.
 
@@ -120,10 +124,10 @@ This happened in conjunction with step 8 because I decided to wire them entirely
 
 ***
 ### Step 10:
-Cleaning up loose ends.
+Cleaning up loose ends.  Stare at it.
 
 Test the circuit **again**, secure the flowers, put in the battery, and solder all the things.  
 
 I'm also considering this step to be the planning phase for expanding the installation piece and getting it in place.
 
-and put the piece in place.  
+[![](https://images.squarespace-cdn.com/content/v1/5c4815f1da02bc7fba53a3f3/1621317166554-MZ9QMEUVGJ4SQVFUSFPZ/ke17ZwdGBToddI8pDm48kA19RyzzBLTiAdxICwx0C5FZw-zPPgdn4jUwVcJE1ZvWQUxwkmyExglNqGp0IvTJZamWLI2zvYWH8K3-s_4yszcp2ryTI0HqTOaaUohrI8PIl-t5I3wgV9rzyywMwaDyIZpLx9KZo5UEEVSkRspqpM8/Screen+Shot+2021-05-17+at+10.51.40+PM.png?format=500w)](https://www.youtube.com/watch?v=5Nv4xvKRKXI)
