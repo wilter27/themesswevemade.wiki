@@ -6,7 +6,7 @@
 [Begin flower assembly.](https://github.com/wilter27/themesswevemade/wiki#step-3)  
 [Program the ATTiny85.](https://github.com/wilter27/themesswevemade/wiki#step-4)  
 [Diagram the circuit.](https://github.com/wilter27/themesswevemade/wiki#step-5)  
-[Test the circuit.](https://github.com/wilter27/themesswevemade/wiki#step-6) 
+[Test the circuit.](https://github.com/wilter27/themesswevemade/wiki#step-6)  
 [Create base.](https://github.com/wilter27/themesswevemade/wiki#step-7)  
 [Create a general wiring foundation](https://github.com/wilter27/themesswevemade/wiki#step-8)  
 [Place LED and cap sensor VHS flowers.](https://github.com/wilter27/themesswevemade/wiki#step-9)  
